@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jiajun Duan · 段家骏 | Huazhong University of Science and Technology</title>
-<meta name="description" content="Jiajun Duan (段家骏), master's student in Software Engineering at Huazhong University of Science and Technology. Deep learning and computer vision.">
+<meta name="description" content="Jiajun Duan (段家骏), master's student in Software Engineering at Huazhong University of Science and Technology.">
 <meta name="author" content="Jiajun Duan">
-<link rel="stylesheet" href="style.css">
-<script defer src="page.js"></script>
+<link rel="stylesheet" href="style.css?v=2">
+<script defer src="page.js?v=2"></script>
 </head>
 <body>
 <header><div class="wrap bar">
 <a class="brand" href="#top"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M3 28 13 6h7a11 11 0 0 1 0 22h-6L30 6" fill="none" stroke="currentColor" stroke-width="4"/></svg>J. Duan</a>
-<nav><a href="#research" data-cn="研究">Research</a><a href="#education" data-cn="教育">Education</a></nav>
+<nav><a href="#education" data-cn="教育">Education</a></nav>
 <button id="language" lang="zh-CN">中文</button>
 </div></header>
 <main id="top" class="wrap">
@@ -21,22 +21,9 @@
 <div class="kicker" data-cn="华中科技大学 · 软件学院">HUST &nbsp; / &nbsp; SCHOOL OF SOFTWARE ENGINEERING</div>
 <h1>Jiajun Duan <span lang="zh-CN">段家骏</span></h1>
 <p class="lead" data-cn="我在华中科技大学软件学院攻读软件工程硕士学位，师从沈刚老师。">I’m a master’s student in Software Engineering at <strong>Huazhong University of Science and Technology</strong>, advised by <strong>Gang Shen</strong> (沈刚).</p>
-<p data-cn="我的研究兴趣是深度学习与计算机视觉，尤其关注扩散模型如何从噪声中生成图像。">My research interests are deep learning and computer vision, particularly how diffusion models generate images from noise.</p>
 <div class="contact"><a href="mailto:cr717djj@hust.edu.cn">cr717djj@hust.edu.cn</a><button id="copy" aria-label="Copy email" title="Copy email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg></button><a class="git" href="https://github.com/CR7god">GitHub</a></div>
 <small id="status" role="status"></small>
 </div>
-<figure>
-<div class="frame"><canvas width="800" height="710" aria-label="Interactive illustration of a handwritten digit emerging from noise"></canvas><span>MNIST &nbsp; / &nbsp; 07</span><button id="motion" aria-label="Pause animation">Ⅱ</button></div>
-<figcaption><label for="noise" data-cn="噪声">Noise</label><input id="noise" type="range" min="0" max="100" value="18"><output id="level" for="noise">18%</output></figcaption>
-<small data-cn="粒子示意图 · 拖动滑块调节噪声">Particle illustration · Drag to vary the noise</small>
-</figure>
-</section>
-<section id="research" class="row">
-<h2 data-cn="研究项目">Research</h2>
-<article><h3 data-cn="用扩散模型生成手写数字">Handwritten digit generation with diffusion models</h3>
-<div class="tags">SD3–MNIST &nbsp; / &nbsp; PyTorch &nbsp; / &nbsp; DiT</div>
-<p data-cn="我在 MNIST 上复现了 Stable Diffusion 3 的建模流程。先用变分自编码器将数字图像压缩到潜空间，再用扩散 Transformer 学习生成过程。">I implemented an SD3-style pipeline on MNIST. A variational autoencoder compresses digit images into a latent representation, where a diffusion transformer learns the generation process.</p>
-<p data-cn="实验对比了线性与余弦两种噪声调度，观察它们对生成数字的影响。上方的粒子动画用于解释噪声变化，并非模型实测输出。">I compared linear and cosine noise schedules to study their effect on generated digits. The interactive sketch above illustrates noise levels independently of the trained model.</p></article>
 </section>
 <section id="education" class="row"><h2 data-cn="教育经历">Education</h2>
 <div><article><h3 data-cn="华中科技大学">Huazhong University of Science and Technology</h3><p data-cn="软件学院 · 软件工程硕士在读 · 武汉">Master’s student in Software Engineering · Wuhan, China</p></article>
